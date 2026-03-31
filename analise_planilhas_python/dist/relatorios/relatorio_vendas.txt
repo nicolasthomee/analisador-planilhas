@@ -1,0 +1,41 @@
+============================================================
+  RELATÓRIO DE ANÁLISE — vendas.xlsx
+  Gerado em: 31/03/2026 16:52:51
+============================================================
+
+📊 RESUMO GERAL
+   Total de registros : 4
+   Total de colunas   : 4
+   Colunas            : produto, quantidade, preco, total
+   Total de vendas    : R$ 670,00
+   Cálculo aplicado   : total = quantidade × preco
+
+────────────────────────────────────────────────────────────
+🔎 QUALIDADE DOS DADOS
+
+   ✅ Nenhum valor nulo encontrado.
+
+   Registros duplicados: 0
+
+────────────────────────────────────────────────────────────
+🔍 DETECÇÃO INTELIGENTE
+
+   ✅ Nenhum outlier significativo detectado.
+
+   ✅ Nenhum erro de digitação detectado.
+
+────────────────────────────────────────────────────────────
+🛒 VENDAS POR PRODUTO (Top 10)
+
+   • Tênis: R$ 300,00
+   • Camisa: R$ 250,00
+   • Calça: R$ 120,00
+
+────────────────────────────────────────────────────────────
+⚠️  ALERTAS
+
+   ✅ Nenhum problema crítico encontrado.
+
+============================================================
+  FIM DO RELATÓRIO
+============================================================

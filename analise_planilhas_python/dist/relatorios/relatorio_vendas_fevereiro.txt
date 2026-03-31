@@ -1,0 +1,58 @@
+============================================================
+  RELATÓRIO DE ANÁLISE — vendas_fevereiro.xlsx
+  Gerado em: 31/03/2026 16:52:27
+============================================================
+
+📊 RESUMO GERAL
+   Total de registros : 40
+   Total de colunas   : 4
+   Colunas            : produto, quantidade, preco, total
+   Total de vendas    : R$ 327.324,32
+   Cálculo aplicado   : total = quantidade × preco
+
+────────────────────────────────────────────────────────────
+🔎 QUALIDADE DOS DADOS
+
+   Valores nulos por coluna:
+     • quantidade: 1 nulo(s)
+     • total: 1 nulo(s)
+
+   Registros duplicados: 0
+
+   Valores negativos por coluna:
+     • preco: 1 negativo(s)
+     • total: 1 negativo(s)
+
+────────────────────────────────────────────────────────────
+🔍 DETECÇÃO INTELIGENTE
+
+   Outliers detectados (Z-score > 3σ):
+     • preco: 1 ocorrência(s) — índices: [22]
+
+   Possíveis erros de digitação / variações:
+     • 'notebook': encontradas variações ['NOTEBOOK', 'Notebook', 'notebook']
+
+────────────────────────────────────────────────────────────
+🛒 VENDAS POR PRODUTO (Top 10)
+
+   • Notebook: R$ 89.923,19
+   • NOTEBOOK: R$ 66.846,08
+   • Mouse: R$ 59.012,63
+   • Headset: R$ 27.227,76
+   • notebook: R$ 24.447,88
+   • Monitor: R$ 23.179,53
+   • Teclado: R$ 22.138,45
+   • Webcam: R$ 14.548,80
+
+────────────────────────────────────────────────────────────
+⚠️  ALERTAS
+
+   ⚠️  2 valor(es) nulo(s) encontrado(s) em 2 coluna(s).
+   ⚠️  1 valor(es) negativo(s) na coluna 'preco'.
+   ⚠️  1 valor(es) negativo(s) na coluna 'total'.
+   🔍 1 outlier(s) na coluna 'preco' (índices: [22]).
+   ✏️  Possível erro de digitação: ['NOTEBOOK', 'Notebook', 'notebook'] (variações de 'notebook').
+
+============================================================
+  FIM DO RELATÓRIO
+============================================================

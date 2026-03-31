@@ -1,0 +1,100 @@
+2026-03-31 16:51:47 [INFO] 
+==================================================
+2026-03-31 16:51:47 [INFO] 🚀 Iniciando Analisador de Planilhas
+2026-03-31 16:51:47 [INFO] 📂 Pasta de dados: C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dist\dados
+2026-03-31 16:51:47 [INFO] 📁 Relatórios em: C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dist\relatorios
+2026-03-31 16:51:47 [INFO] ==================================================
+
+2026-03-31 16:51:47 [WARNING] Pasta 'C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dist\dados' não encontrada. Criando...
+2026-03-31 16:51:47 [WARNING] Nenhum arquivo .xlsx para processar.
+2026-03-31 16:51:47 [INFO] ❌ Nenhuma planilha encontrada. Coloque arquivos .xlsx na pasta 'dados/'.
+2026-03-31 16:52:27 [INFO] 
+==================================================
+2026-03-31 16:52:27 [INFO] 🚀 Iniciando Analisador de Planilhas
+2026-03-31 16:52:27 [INFO] 📂 Pasta de dados: C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dados
+2026-03-31 16:52:27 [INFO] 📁 Relatórios em: C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dist\relatorios
+2026-03-31 16:52:27 [INFO] ==================================================
+
+2026-03-31 16:52:27 [INFO] 📂 2 arquivo(s) .xlsx encontrado(s) em 'C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dados'
+2026-03-31 16:52:27 [INFO] 📄 Lendo arquivo: vendas_fevereiro.xlsx
+2026-03-31 16:52:27 [INFO]    ✅ 40 registros | 3 colunas
+2026-03-31 16:52:27 [INFO] 📄 Lendo arquivo: vendas_janeiro.xlsx
+2026-03-31 16:52:27 [INFO]    ✅ 50 registros | 3 colunas
+2026-03-31 16:52:27 [INFO] 📊 2/2 planilha(s) carregada(s) com sucesso.
+2026-03-31 16:52:27 [INFO] 
+─────────────────────────────────────────────
+2026-03-31 16:52:27 [INFO] 📄 Processando: vendas_fevereiro.xlsx
+2026-03-31 16:52:27 [INFO] ─────────────────────────────────────────────
+2026-03-31 16:52:27 [INFO]    🔬 Iniciando análise...
+2026-03-31 16:52:27 [INFO]    💰 Coluna 'total' calculada: quantidade × preco
+2026-03-31 16:52:27 [INFO]    🔍 Outliers em 'preco': 1 registros
+2026-03-31 16:52:27 [INFO]    ✅ Análise concluída. 5 alerta(s) gerado(s).
+2026-03-31 16:52:27 [INFO]    📝 Relatório .txt salvo: relatorio_vendas_fevereiro.txt
+2026-03-31 16:52:27 [INFO]    📊 Relatório .xlsx salvo: relatorio_vendas_fevereiro.xlsx
+2026-03-31 16:52:27 [INFO]    📈 Gráfico salvo: grafico_vendas_vendas_fevereiro.png
+2026-03-31 16:52:27 [INFO] 
+⚠️  Alertas para 'vendas_fevereiro.xlsx':
+2026-03-31 16:52:27 [INFO]    ⚠️  2 valor(es) nulo(s) encontrado(s) em 2 coluna(s).
+2026-03-31 16:52:27 [INFO]    ⚠️  1 valor(es) negativo(s) na coluna 'preco'.
+2026-03-31 16:52:27 [INFO]    ⚠️  1 valor(es) negativo(s) na coluna 'total'.
+2026-03-31 16:52:27 [INFO]    🔍 1 outlier(s) na coluna 'preco' (índices: [22]).
+2026-03-31 16:52:27 [INFO]    ✏️  Possível erro de digitação: ['NOTEBOOK', 'Notebook', 'notebook'] (variações de 'notebook').
+2026-03-31 16:52:27 [INFO] 
+─────────────────────────────────────────────
+2026-03-31 16:52:27 [INFO] 📄 Processando: vendas_janeiro.xlsx
+2026-03-31 16:52:27 [INFO] ─────────────────────────────────────────────
+2026-03-31 16:52:27 [INFO]    🔬 Iniciando análise...
+2026-03-31 16:52:27 [INFO]    💰 Coluna 'total' calculada: quantidade × preco
+2026-03-31 16:52:27 [INFO]    🔍 Outliers em 'preco': 1 registros
+2026-03-31 16:52:27 [INFO]    🔍 Outliers em 'total': 1 registros
+2026-03-31 16:52:27 [INFO]    ✅ Análise concluída. 7 alerta(s) gerado(s).
+2026-03-31 16:52:27 [INFO]    📝 Relatório .txt salvo: relatorio_vendas_janeiro.txt
+2026-03-31 16:52:27 [INFO]    📊 Relatório .xlsx salvo: relatorio_vendas_janeiro.xlsx
+2026-03-31 16:52:27 [INFO]    📈 Gráfico salvo: grafico_vendas_vendas_janeiro.png
+2026-03-31 16:52:27 [INFO] 
+⚠️  Alertas para 'vendas_janeiro.xlsx':
+2026-03-31 16:52:27 [INFO]    ⚠️  4 valor(es) nulo(s) encontrado(s) em 3 coluna(s).
+2026-03-31 16:52:27 [INFO]    ⚠️  1 registro(s) duplicado(s) detectado(s).
+2026-03-31 16:52:27 [INFO]    ⚠️  1 valor(es) negativo(s) na coluna 'quantidade'.
+2026-03-31 16:52:27 [INFO]    ⚠️  1 valor(es) negativo(s) na coluna 'total'.
+2026-03-31 16:52:27 [INFO]    🔍 1 outlier(s) na coluna 'preco' (índices: [33]).
+2026-03-31 16:52:27 [INFO]    🔍 1 outlier(s) na coluna 'total' (índices: [33]).
+2026-03-31 16:52:27 [INFO]    ✏️  Possível erro de digitação: ['CAMISA', 'Camisa', 'camisa'] (variações de 'camisa').
+2026-03-31 16:52:27 [INFO] 
+==================================================
+2026-03-31 16:52:27 [INFO] ✅ Processamento concluído!
+2026-03-31 16:52:27 [INFO]    2 arquivo(s) analisado(s).
+2026-03-31 16:52:27 [INFO]    Relatórios salvos em: C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dist\relatorios
+2026-03-31 16:52:27 [INFO] ==================================================
+
+2026-03-31 16:52:51 [INFO] 
+==================================================
+2026-03-31 16:52:51 [INFO] 🚀 Iniciando Analisador de Planilhas
+2026-03-31 16:52:51 [INFO] 📂 Pasta de dados: C:\Users\Nicolas\Desktop\projetos pessoal\analise_planilhas_python\data
+2026-03-31 16:52:51 [INFO] 📁 Relatórios em: C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dist\relatorios
+2026-03-31 16:52:51 [INFO] ==================================================
+
+2026-03-31 16:52:51 [INFO] 📂 1 arquivo(s) .xlsx encontrado(s) em 'C:\Users\Nicolas\Desktop\projetos pessoal\analise_planilhas_python\data'
+2026-03-31 16:52:51 [INFO] 📄 Lendo arquivo: vendas.xlsx
+2026-03-31 16:52:51 [INFO]    ✅ 4 registros | 3 colunas
+2026-03-31 16:52:51 [INFO] 📊 1/1 planilha(s) carregada(s) com sucesso.
+2026-03-31 16:52:51 [INFO] 
+─────────────────────────────────────────────
+2026-03-31 16:52:51 [INFO] 📄 Processando: vendas.xlsx
+2026-03-31 16:52:51 [INFO] ─────────────────────────────────────────────
+2026-03-31 16:52:51 [INFO]    🔬 Iniciando análise...
+2026-03-31 16:52:51 [INFO]    💰 Coluna 'total' calculada: quantidade × preco
+2026-03-31 16:52:51 [INFO]    ✅ Análise concluída. 1 alerta(s) gerado(s).
+2026-03-31 16:52:51 [INFO]    📝 Relatório .txt salvo: relatorio_vendas.txt
+2026-03-31 16:52:51 [INFO]    📊 Relatório .xlsx salvo: relatorio_vendas.xlsx
+2026-03-31 16:52:51 [INFO]    📈 Gráfico salvo: grafico_vendas_vendas.png
+2026-03-31 16:52:51 [INFO] 
+⚠️  Alertas para 'vendas.xlsx':
+2026-03-31 16:52:51 [INFO]    ✅ Nenhum problema crítico encontrado.
+2026-03-31 16:52:51 [INFO] 
+==================================================
+2026-03-31 16:52:51 [INFO] ✅ Processamento concluído!
+2026-03-31 16:52:51 [INFO]    1 arquivo(s) analisado(s).
+2026-03-31 16:52:51 [INFO]    Relatórios salvos em: C:\Users\Nicolas\Downloads\files\analise_planilhas_python\analise_planilhas_python\dist\relatorios
+2026-03-31 16:52:51 [INFO] ==================================================
+

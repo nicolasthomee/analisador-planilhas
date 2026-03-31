@@ -1,0 +1,22 @@
+{
+    "pasta_dados": "dados",
+    "pasta_relatorios": "relatorios",
+    "colunas_numericas": [
+        "quantidade",
+        "preco",
+        "total",
+        "valor",
+        "price",
+        "qty"
+    ],
+    "colunas_produto": [
+        "produto",
+        "product",
+        "item",
+        "descricao",
+        "nome"
+    ],
+    "outlier_desvios": 3,
+    "gerar_graficos": true,
+    "encoding_txt": "utf-8"
+}

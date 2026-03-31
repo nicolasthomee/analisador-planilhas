@@ -1,0 +1,64 @@
+============================================================
+  RELATÓRIO DE ANÁLISE — vendas_janeiro.xlsx
+  Gerado em: 31/03/2026 16:52:27
+============================================================
+
+📊 RESUMO GERAL
+   Total de registros : 50
+   Total de colunas   : 4
+   Colunas            : produto, quantidade, preco, total
+   Total de vendas    : R$ 155.143,50
+   Cálculo aplicado   : total = quantidade × preco
+
+────────────────────────────────────────────────────────────
+🔎 QUALIDADE DOS DADOS
+
+   Valores nulos por coluna:
+     • quantidade: 1 nulo(s)
+     • preco: 1 nulo(s)
+     • total: 2 nulo(s)
+
+   Registros duplicados: 1
+
+   Valores negativos por coluna:
+     • quantidade: 1 negativo(s)
+     • total: 1 negativo(s)
+
+────────────────────────────────────────────────────────────
+🔍 DETECÇÃO INTELIGENTE
+
+   Outliers detectados (Z-score > 3σ):
+     • preco: 1 ocorrência(s) — índices: [33]
+     • total: 1 ocorrência(s) — índices: [33]
+
+   Possíveis erros de digitação / variações:
+     • 'camisa': encontradas variações ['CAMISA', 'Camisa', 'camisa']
+
+────────────────────────────────────────────────────────────
+🛒 VENDAS POR PRODUTO (Top 10)
+
+   • CAMISA: R$ 95.791,61
+   • Boné: R$ 12.101,63
+   • Tênis: R$ 10.365,08
+   • Calça: R$ 8.432,91
+   • camisa: R$ 6.394,34
+   • Vestido: R$ 5.622,83
+   • Mochila: R$ 5.505,80
+   • Casaco: R$ 4.843,24
+   • Camisa: R$ 3.940,66
+   • Meias: R$ 2.145,40
+
+────────────────────────────────────────────────────────────
+⚠️  ALERTAS
+
+   ⚠️  4 valor(es) nulo(s) encontrado(s) em 3 coluna(s).
+   ⚠️  1 registro(s) duplicado(s) detectado(s).
+   ⚠️  1 valor(es) negativo(s) na coluna 'quantidade'.
+   ⚠️  1 valor(es) negativo(s) na coluna 'total'.
+   🔍 1 outlier(s) na coluna 'preco' (índices: [33]).
+   🔍 1 outlier(s) na coluna 'total' (índices: [33]).
+   ✏️  Possível erro de digitação: ['CAMISA', 'Camisa', 'camisa'] (variações de 'camisa').
+
+============================================================
+  FIM DO RELATÓRIO
+============================================================
